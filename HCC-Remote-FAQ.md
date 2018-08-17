@@ -1,0 +1,5 @@
+**Q:** Will HCC Remote for iOS be released anytime soon?  
+**A:** No, there is no hardware to develop on, nor bandwidth available for development. However, if you would like to contribute - the remote API is open and available (see [DZ code](https://github.com/home-climate-control/dz/tree/master/dz3-master/dz3-connector) for details), and feel free to join [HCC forum](http://groups.google.com/group/home-climate-control) for coordination with other active efforts.
+
+**Q:** Will HCC Remote work if I [install it from Google Play](https://play.google.com/store/apps/details?id=net.sf.dz4.android.remote)?  
+**A:** No, it will not. It is merely an interface for the whole [Home Climate Control ecosystem](http://homeclimatecontrol.com/), you need [the rest of the software](https://github.com/home-climate-control/dz), the sensors, and the actuators for it to work.
